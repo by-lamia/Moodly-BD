@@ -1,5 +1,4 @@
-<p align="center"><img width="100%" alt="Moodly" src="https://github.com/user-attachments/assets/1c60462b-8c7e-45ad-b764-
-                    71b2360a2cda" /></p>
+<p align="center"><img src="moodly-banner.jpg" alt="Moodly" width="100%"></p>
 <p align="center">
   <a href="https://moodly-bd.netlify.app"><b>Try it live → moodly-bd.netlify.app</b></a>
 </p>
